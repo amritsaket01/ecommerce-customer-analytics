@@ -1,0 +1,501 @@
+product_id,product_name,category,brand,unit_price
+PRD-00001,Playmobil Remote Car,Toys & Games,Playmobil,31.66
+PRD-00002,Decathlon Badminton Racket,Sports & Outdoors,Decathlon,47.48
+PRD-00003,Playmobil Puzzle,Toys & Games,Playmobil,18.77
+PRD-00004,Maybelline Shampoo,Beauty & Personal Care,Maybelline,13.32
+PRD-00005,LG Wireless Headphones,Electronics,LG,314.58
+PRD-00006,Nestle Coffee Beans,Grocery,Nestle,18.97
+PRD-00007,Playmobil Building Blocks Set,Toys & Games,Playmobil,25.24
+PRD-00008,Fisher-Price Action Figure,Toys & Games,Fisher-Price,24.9
+PRD-00009,Levi's Jacket,Clothing,Levi's,12.2
+PRD-00010,Wilson Yoga Mat,Sports & Outdoors,Wilson,12.26
+PRD-00011,Breville Cookware Set,Home & Kitchen,Breville,191.46
+PRD-00012,Unilever Coffee Beans,Grocery,Unilever,7.69
+PRD-00013,The Ordinary Moisturizer,Beauty & Personal Care,The Ordinary,3.75
+PRD-00014,Fisher-Price Plush Toy,Toys & Games,Fisher-Price,128.03
+PRD-00015,Columbia Tent,Sports & Outdoors,Columbia,33.39
+PRD-00016,Levi's Sweater,Clothing,Levi's,14.35
+PRD-00017,Random House Cookbook,Books,Random House,19.1
+PRD-00018,Sony Smartphone,Electronics,Sony,369.34
+PRD-00019,Playmobil Puzzle,Toys & Games,Playmobil,44.75
+PRD-00020,The Ordinary Moisturizer,Beauty & Personal Care,The Ordinary,38.04
+PRD-00021,Ravensburger Plush Toy,Toys & Games,Ravensburger,16.74
+PRD-00022,Dyson Cookware Set,Home & Kitchen,Dyson,187.74
+PRD-00023,PepsiCo Coffee Beans,Grocery,PepsiCo,22.24
+PRD-00024,Kraft Olive Oil,Grocery,Kraft,22.82
+PRD-00025,Ravensburger Remote Car,Toys & Games,Ravensburger,34.99
+PRD-00026,Zara Dress,Clothing,Zara,29.46
+PRD-00027,The North Face Dumbbell Set,Sports & Outdoors,The North Face,36.09
+PRD-00028,Xiaomi Smartphone,Electronics,Xiaomi,44.29
+PRD-00029,Adidas Jacket,Clothing,Adidas,26.49
+PRD-00030,Estee Lauder Lipstick,Beauty & Personal Care,Estee Lauder,5.28
+PRD-00031,L'Oreal Moisturizer,Beauty & Personal Care,L'Oreal,8.07
+PRD-00032,Kraft Pasta,Grocery,Kraft,12.48
+PRD-00033,KitchenAid Coffee Maker,Home & Kitchen,KitchenAid,61.72
+PRD-00034,Breville Toaster,Home & Kitchen,Breville,84.98
+PRD-00035,Yonex Hiking Backpack,Sports & Outdoors,Yonex,81.03
+PRD-00036,Uniqlo Jacket,Clothing,Uniqlo,46.11
+PRD-00037,Adidas Dress,Clothing,Adidas,43.72
+PRD-00038,Yonex Badminton Racket,Sports & Outdoors,Yonex,46.48
+PRD-00039,Zara Sneakers,Clothing,Zara,23.29
+PRD-00040,L'Oreal Sunscreen,Beauty & Personal Care,L'Oreal,10.52
+PRD-00041,Under Armour Hiking Backpack,Sports & Outdoors,Under Armour,34.48
+PRD-00042,Fisher-Price Building Blocks Set,Toys & Games,Fisher-Price,28.72
+PRD-00043,Estee Lauder Sunscreen,Beauty & Personal Care,Estee Lauder,22.89
+PRD-00044,IKEA Blender,Home & Kitchen,IKEA,138.4
+PRD-00045,Hasbro Board Game,Toys & Games,Hasbro,27.23
+PRD-00046,Fisher-Price Plush Toy,Toys & Games,Fisher-Price,41.64
+PRD-00047,Columbia Dumbbell Set,Sports & Outdoors,Columbia,17.93
+PRD-00048,KitchenAid Air Fryer,Home & Kitchen,KitchenAid,88.54
+PRD-00049,Maybelline Serum,Beauty & Personal Care,Maybelline,24.88
+PRD-00050,Levi's Sneakers,Clothing,Levi's,81.59
+PRD-00051,Uniqlo Dress,Clothing,Uniqlo,31.45
+PRD-00052,Dell Digital Camera,Electronics,Dell,20.72
+PRD-00053,Hasbro Plush Toy,Toys & Games,Hasbro,25.12
+PRD-00054,Nivea Sunscreen,Beauty & Personal Care,Nivea,34.08
+PRD-00055,Dove Serum,Beauty & Personal Care,Dove,10.96
+PRD-00056,Fisher-Price Puzzle,Toys & Games,Fisher-Price,34.51
+PRD-00057,Columbia Badminton Racket,Sports & Outdoors,Columbia,21.0
+PRD-00058,Penguin Biography,Books,Penguin,45.18
+PRD-00059,Uniqlo Hoodie,Clothing,Uniqlo,28.38
+PRD-00060,Samsung Smartphone,Electronics,Samsung,57.23
+PRD-00061,Dove Serum,Beauty & Personal Care,Dove,16.24
+PRD-00062,Wilson Badminton Racket,Sports & Outdoors,Wilson,58.51
+PRD-00063,HarperCollins Self-Help Book,Books,HarperCollins,23.52
+PRD-00064,LEGO Remote Car,Toys & Games,LEGO,64.37
+PRD-00065,Maybelline Lipstick,Beauty & Personal Care,Maybelline,15.15
+PRD-00066,HarperCollins Self-Help Book,Books,HarperCollins,26.61
+PRD-00067,HarperCollins Novel,Books,HarperCollins,7.82
+PRD-00068,T-fal Air Fryer,Home & Kitchen,T-fal,35.73
+PRD-00069,Xiaomi Bluetooth Speaker,Electronics,Xiaomi,50.33
+PRD-00070,Under Armour Tent,Sports & Outdoors,Under Armour,28.09
+PRD-00071,Levi's Hoodie,Clothing,Levi's,56.16
+PRD-00072,Columbia Yoga Mat,Sports & Outdoors,Columbia,32.14
+PRD-00073,LEGO Puzzle,Toys & Games,LEGO,23.0
+PRD-00074,Zara T-Shirt,Clothing,Zara,43.01
+PRD-00075,Sony Bluetooth Speaker,Electronics,Sony,277.0
+PRD-00076,Breville Vacuum Cleaner,Home & Kitchen,Breville,55.25
+PRD-00077,KitchenAid Toaster,Home & Kitchen,KitchenAid,35.57
+PRD-00078,Nivea Sunscreen,Beauty & Personal Care,Nivea,58.36
+PRD-00079,Random House Self-Help Book,Books,Random House,14.84
+PRD-00080,Playmobil Puzzle,Toys & Games,Playmobil,24.87
+PRD-00081,L'Oreal Shampoo,Beauty & Personal Care,L'Oreal,19.81
+PRD-00082,Wilson Dumbbell Set,Sports & Outdoors,Wilson,74.12
+PRD-00083,Playmobil Action Figure,Toys & Games,Playmobil,12.22
+PRD-00084,Zara Hoodie,Clothing,Zara,125.41
+PRD-00085,Dell Tablet,Electronics,Dell,133.81
+PRD-00086,Bose Laptop,Electronics,Bose,315.37
+PRD-00087,Maybelline Sunscreen,Beauty & Personal Care,Maybelline,10.36
+PRD-00088,Yonex Running Shoes,Sports & Outdoors,Yonex,55.43
+PRD-00089,Zara Sneakers,Clothing,Zara,110.91
+PRD-00090,Oxford Novel,Books,Oxford,41.84
+PRD-00091,Nike T-Shirt,Clothing,Nike,52.06
+PRD-00092,Dove Moisturizer,Beauty & Personal Care,Dove,13.18
+PRD-00093,Wilson Running Shoes,Sports & Outdoors,Wilson,115.44
+PRD-00094,Columbia Hiking Backpack,Sports & Outdoors,Columbia,15.11
+PRD-00095,T-fal Toaster,Home & Kitchen,T-fal,39.19
+PRD-00096,Estee Lauder Shampoo,Beauty & Personal Care,Estee Lauder,21.14
+PRD-00097,IKEA Blender,Home & Kitchen,IKEA,23.78
+PRD-00098,Xiaomi Digital Camera,Electronics,Xiaomi,113.24
+PRD-00099,Xiaomi Bluetooth Speaker,Electronics,Xiaomi,367.37
+PRD-00100,PepsiCo Cereal,Grocery,PepsiCo,7.71
+PRD-00101,Kraft Chocolate Bar,Grocery,Kraft,16.74
+PRD-00102,Maybelline Moisturizer,Beauty & Personal Care,Maybelline,92.72
+PRD-00103,Philips Coffee Maker,Home & Kitchen,Philips,96.68
+PRD-00104,PepsiCo Soft Drink Pack,Grocery,PepsiCo,16.58
+PRD-00105,Ravensburger Action Figure,Toys & Games,Unknown,63.5
+PRD-00106,Dove Serum,Beauty & Personal Care,Dove,17.09
+PRD-00107,Columbia Dumbbell Set,Sports & Outdoors,Columbia,85.93
+PRD-00108,Dyson Air Fryer,Home & Kitchen,Dyson,53.45
+PRD-00109,Sony Digital Camera,Electronics,Sony,240.49
+PRD-00110,Kraft Olive Oil,Grocery,Kraft,17.74
+PRD-00111,Wilson Badminton Racket,Sports & Outdoors,Wilson,27.7
+PRD-00112,Adidas T-Shirt,Clothing,Adidas,9.1
+PRD-00113,KitchenAid Air Fryer,Home & Kitchen,KitchenAid,38.84
+PRD-00114,HarperCollins Sci-Fi Novel,Books,HarperCollins,31.71
+PRD-00115,Nike T-Shirt,Clothing,Nike,19.72
+PRD-00116,Fisher-Price Action Figure,Toys & Games,Fisher-Price,56.23
+PRD-00117,Ravensburger Remote Car,Toys & Games,Ravensburger,17.35
+PRD-00118,Estee Lauder Shampoo,Beauty & Personal Care,Estee Lauder,19.44
+PRD-00119,The North Face Hiking Backpack,Sports & Outdoors,The North Face,48.93
+PRD-00120,Maybelline Moisturizer,Beauty & Personal Care,Maybelline,11.93
+PRD-00121,Penguin Novel,Books,Penguin,16.36
+PRD-00122,Maybelline Perfume,Beauty & Personal Care,Maybelline,8.69
+PRD-00123,LG Wireless Headphones,Electronics,LG,132.18
+PRD-00124,Columbia Badminton Racket,Sports & Outdoors,Columbia,46.19
+PRD-00125,Apple Tablet,Electronics,Apple,23.27
+PRD-00126,Wilson Hiking Backpack,Sports & Outdoors,Wilson,25.89
+PRD-00127,IKEA Blender,Home & Kitchen,IKEA,89.82
+PRD-00128,Adidas Sneakers,Clothing,Adidas,18.47
+PRD-00129,LG Wireless Headphones,Electronics,LG,271.25
+PRD-00130,HarperCollins Novel,Books,HarperCollins,23.91
+PRD-00131,Adidas T-Shirt,Clothing,Adidas,43.25
+PRD-00132,Nestle Coffee Beans,Grocery,Nestle,16.26
+PRD-00133,Random House Novel,Books,Random House,8.09
+PRD-00134,Breville Coffee Maker,Home & Kitchen,Breville,148.59
+PRD-00135,Penguin Sci-Fi Novel,Books,Penguin,10.91
+PRD-00136,Dell 4K TV,Electronics,Dell,198.17
+PRD-00137,Kellogg's Pasta,Grocery,Kellogg's,27.08
+PRD-00138,Columbia Yoga Mat,Sports & Outdoors,Columbia,38.08
+PRD-00139,Ravensburger Plush Toy,Toys & Games,Ravensburger,27.68
+PRD-00140,Apple Digital Camera,Electronics,Apple,72.71
+PRD-00141,Wilson Running Shoes,Sports & Outdoors,Wilson,172.37
+PRD-00142,Decathlon Hiking Backpack,Sports & Outdoors,Decathlon,25.93
+PRD-00143,Nestle Chocolate Bar,Grocery,Nestle,15.18
+PRD-00144,Penguin Sci-Fi Novel,Books,Penguin,33.95
+PRD-00145,Under Armour Hiking Backpack,Sports & Outdoors,Under Armour,82.93
+PRD-00146,Breville Air Fryer,Home & Kitchen,Breville,93.56
+PRD-00147,Breville Vacuum Cleaner,Home & Kitchen,Breville,78.14
+PRD-00148,Random House Novel,Books,Random House,9.58
+PRD-00149,Wilson Tent,Sports & Outdoors,Wilson,165.72
+PRD-00150,HP Tablet,Electronics,HP,228.08
+PRD-00151,LEGO Puzzle,Toys & Games,LEGO,30.18
+PRD-00152,Unilever Coffee Beans,Grocery,Unilever,6.38
+PRD-00153,Nike Jeans,Clothing,Nike,37.95
+PRD-00154,Penguin Self-Help Book,Books,Penguin,17.71
+PRD-00155,Xiaomi Smartphone,Electronics,Xiaomi,913.98
+PRD-00156,Dove Lipstick,Beauty & Personal Care,Dove,22.35
+PRD-00157,KitchenAid Cookware Set,Home & Kitchen,KitchenAid,76.02
+PRD-00158,Nivea Lipstick,Beauty & Personal Care,Nivea,11.59
+PRD-00159,Maybelline Shampoo,Beauty & Personal Care,Maybelline,14.19
+PRD-00160,Mattel Puzzle,Toys & Games,Mattel,40.72
+PRD-00161,Sony Bluetooth Speaker,Electronics,Sony,36.31
+PRD-00162,Kellogg's Coffee Beans,Grocery,Kellogg's,18.14
+PRD-00163,Nike Jeans,Clothing,Nike,67.73
+PRD-00164,HP Tablet,Electronics,HP,84.73
+PRD-00165,HarperCollins Sci-Fi Novel,Books,HarperCollins,21.59
+PRD-00166,Breville Toaster,Home & Kitchen,Breville,181.48
+PRD-00167,Playmobil Puzzle,Toys & Games,Playmobil,27.68
+PRD-00168,Playmobil Plush Toy,Toys & Games,Playmobil,24.74
+PRD-00169,T-fal Coffee Maker,Home & Kitchen,T-fal,63.98
+PRD-00170,Nestle Soft Drink Pack,Grocery,Nestle,12.51
+PRD-00171,IKEA Vacuum Cleaner,Home & Kitchen,IKEA,47.48
+PRD-00172,Random House Self-Help Book,Books,Random House,14.86
+PRD-00173,Philips Toaster,Home & Kitchen,Philips,89.23
+PRD-00174,Coca-Cola Pasta,Grocery,Coca-Cola,8.67
+PRD-00175,Levi's Jeans,Clothing,Levi's,18.22
+PRD-00176,Sony Wireless Headphones,Electronics,Sony,33.93
+PRD-00177,Under Armour Badminton Racket,Sports & Outdoors,Under Armour,50.48
+PRD-00178,Coca-Cola Cereal,Grocery,Coca-Cola,20.23
+PRD-00179,PepsiCo Soft Drink Pack,Grocery,PepsiCo,13.44
+PRD-00180,Estee Lauder Lipstick,Beauty & Personal Care,Estee Lauder,11.28
+PRD-00181,Unilever Pasta,Grocery,Unilever,7.57
+PRD-00182,Kraft Soft Drink Pack,Grocery,Kraft,9.36
+PRD-00183,Penguin Biography,Books,Penguin,45.54
+PRD-00184,IKEA Air Fryer,Home & Kitchen,IKEA,279.65
+PRD-00185,Ravensburger Action Figure,Toys & Games,Ravensburger,85.82
+PRD-00186,Estee Lauder Sunscreen,Beauty & Personal Care,Estee Lauder,24.01
+PRD-00187,KitchenAid Blender,Home & Kitchen,KitchenAid,682.11
+PRD-00188,Bose Smartwatch,Electronics,Bose,95.91
+PRD-00189,L'Oreal Lipstick,Beauty & Personal Care,L'Oreal,17.87
+PRD-00190,KitchenAid Vacuum Cleaner,Home & Kitchen,KitchenAid,139.22
+PRD-00191,Coca-Cola Olive Oil,Grocery,Coca-Cola,12.67
+PRD-00192,Levi's T-Shirt,Clothing,Levi's,44.79
+PRD-00193,Sony Bluetooth Speaker,Electronics,Sony,31.71
+PRD-00194,LEGO Plush Toy,Toys & Games,LEGO,16.62
+PRD-00195,Adidas T-Shirt,Clothing,Adidas,42.5
+PRD-00196,H&M Sneakers,Clothing,H&M,24.14
+PRD-00197,Oxford Biography,Books,Oxford,9.29
+PRD-00198,Mattel Puzzle,Toys & Games,Mattel,21.1
+PRD-00199,Zara Jeans,Clothing,Zara,43.26
+PRD-00200,Philips Vacuum Cleaner,Home & Kitchen,Philips,122.36
+PRD-00201,Hasbro Puzzle,Toys & Games,Hasbro,9.63
+PRD-00202,Kraft Coffee Beans,Grocery,Kraft,10.96
+PRD-00203,Penguin Biography,Books,Penguin,17.26
+PRD-00204,Adidas Sneakers,Clothing,Adidas,41.9
+PRD-00205,Samsung Digital Camera,Electronics,Samsung,66.69
+PRD-00206,Zara Sneakers,Clothing,Zara,18.99
+PRD-00207,Zara T-Shirt,Clothing,Zara,77.24
+PRD-00208,Maybelline Lipstick,Beauty & Personal Care,Maybelline,4.95
+PRD-00209,HP 4K TV,Electronics,HP,85.65
+PRD-00210,Oxford Sci-Fi Novel,Books,Oxford,14.82
+PRD-00211,L'Oreal Shampoo,Beauty & Personal Care,L'Oreal,18.41
+PRD-00212,Penguin Self-Help Book,Books,Penguin,12.96
+PRD-00213,H&M Hoodie,Clothing,H&M,48.78
+PRD-00214,Ravensburger Action Figure,Toys & Games,Ravensburger,37.86
+PRD-00215,L'Oreal Serum,Beauty & Personal Care,L'Oreal,20.32
+PRD-00216,L'Oreal Shampoo,Beauty & Personal Care,L'Oreal,15.28
+PRD-00217,Zara T-Shirt,Clothing,Zara,31.97
+PRD-00218,Dell Smartphone,Electronics,Dell,193.05
+PRD-00219,Kellogg's Pasta,Grocery,Kellogg's,7.57
+PRD-00220,Under Armour Hiking Backpack,Sports & Outdoors,Under Armour,72.89
+PRD-00221,Dyson Blender,Home & Kitchen,Dyson,147.11
+PRD-00222,Decathlon Badminton Racket,Sports & Outdoors,Decathlon,135.02
+PRD-00223,Dove Lipstick,Beauty & Personal Care,Dove,50.3
+PRD-00224,Kellogg's Chocolate Bar,Grocery,Kellogg's,9.4
+PRD-00225,Philips Cookware Set,Home & Kitchen,Philips,80.11
+PRD-00226,Nestle Soft Drink Pack,Grocery,Nestle,10.14
+PRD-00227,Sony Wireless Headphones,Electronics,Sony,155.59
+PRD-00228,Oxford Sci-Fi Novel,Books,Oxford,16.18
+PRD-00229,Nivea Moisturizer,Beauty & Personal Care,Nivea,22.28
+PRD-00230,Apple Digital Camera,Electronics,Apple,517.38
+PRD-00231,Uniqlo Sneakers,Clothing,Uniqlo,44.07
+PRD-00232,Columbia Running Shoes,Sports & Outdoors,Columbia,22.07
+PRD-00233,Nestle Chocolate Bar,Grocery,Nestle,17.64
+PRD-00234,Oxford Novel,Books,Oxford,20.2
+PRD-00235,Nestle Chocolate Bar,Grocery,Nestle,14.09
+PRD-00236,LEGO Action Figure,Toys & Games,LEGO,35.65
+PRD-00237,Under Armour Running Shoes,Sports & Outdoors,Under Armour,62.5
+PRD-00238,Ravensburger Plush Toy,Toys & Games,Ravensburger,37.7
+PRD-00239,HP Bluetooth Speaker,Electronics,HP,38.43
+PRD-00240,HP Laptop,Electronics,HP,278.6
+PRD-00241,Playmobil Action Figure,Toys & Games,Playmobil,19.55
+PRD-00242,Ravensburger Action Figure,Toys & Games,Ravensburger,22.41
+PRD-00243,H&M Sweater,Clothing,H&M,36.56
+PRD-00244,Scholastic Children's Book,Books,Scholastic,40.79
+PRD-00245,HarperCollins Self-Help Book,Books,HarperCollins,11.01
+PRD-00246,Hasbro Puzzle,Toys & Games,Hasbro,29.33
+PRD-00247,Scholastic Self-Help Book,Books,Scholastic,15.99
+PRD-00248,Wilson Yoga Mat,Sports & Outdoors,Wilson,94.35
+PRD-00249,Breville Air Fryer,Home & Kitchen,Breville,60.46
+PRD-00250,Yonex Running Shoes,Sports & Outdoors,Yonex,57.75
+PRD-00251,L'Oreal Sunscreen,Beauty & Personal Care,L'Oreal,12.18
+PRD-00252,Mattel Remote Car,Toys & Games,Mattel,58.14
+PRD-00253,The North Face Running Shoes,Sports & Outdoors,The North Face,18.32
+PRD-00254,Nike Dress,Clothing,Nike,48.33
+PRD-00255,H&M Jacket,Clothing,H&M,42.0
+PRD-00256,L'Oreal Serum,Beauty & Personal Care,L'Oreal,27.79
+PRD-00257,Fisher-Price Building Blocks Set,Toys & Games,Fisher-Price,12.9
+PRD-00258,Sony Digital Camera,Electronics,Sony,138.05
+PRD-00259,HP Bluetooth Speaker,Electronics,HP,396.83
+PRD-00260,Oxford Self-Help Book,Books,Oxford,44.58
+PRD-00261,Levi's Hoodie,Clothing,Levi's,34.27
+PRD-00262,Ravensburger Puzzle,Toys & Games,Ravensburger,47.47
+PRD-00263,KitchenAid Coffee Maker,Home & Kitchen,KitchenAid,80.76
+PRD-00264,Adidas Jacket,Clothing,Adidas,35.32
+PRD-00265,Coca-Cola Olive Oil,Grocery,Coca-Cola,8.96
+PRD-00266,Zara Dress,Clothing,Zara,36.66
+PRD-00267,Breville Air Fryer,Home & Kitchen,Breville,117.81
+PRD-00268,Nike Sweater,Clothing,Nike,57.61
+PRD-00269,Sony Smartphone,Electronics,Sony,59.66
+PRD-00270,HP Laptop,Electronics,HP,115.51
+PRD-00271,Xiaomi 4K TV,Electronics,Xiaomi,70.77
+PRD-00272,Uniqlo Sweater,Clothing,Uniqlo,37.76
+PRD-00273,HP Tablet,Electronics,HP,133.87
+PRD-00274,HarperCollins Biography,Books,HarperCollins,21.54
+PRD-00275,Estee Lauder Sunscreen,Beauty & Personal Care,Estee Lauder,28.39
+PRD-00276,Wilson Running Shoes,Sports & Outdoors,Wilson,11.3
+PRD-00277,Breville Cookware Set,Home & Kitchen,Breville,16.02
+PRD-00278,Random House Biography,Books,Random House,18.13
+PRD-00279,Nestle Chocolate Bar,Grocery,Nestle,19.96
+PRD-00280,Fisher-Price Action Figure,Toys & Games,Fisher-Price,22.19
+PRD-00281,Bose Smartphone,Electronics,Bose,112.72
+PRD-00282,Levi's Sneakers,Clothing,Levi's,66.13
+PRD-00283,Zara Dress,Clothing,Zara,59.35
+PRD-00284,Uniqlo Hoodie,Clothing,Uniqlo,20.64
+PRD-00285,Simon & Schuster Sci-Fi Novel,Books,Simon & Schuster,25.77
+PRD-00286,Columbia Running Shoes,Sports & Outdoors,Columbia,28.97
+PRD-00287,HP Laptop,Unknown,HP,111.73
+PRD-00288,T-fal Cookware Set,Home & Kitchen,T-fal,37.75
+PRD-00289,Simon & Schuster Self-Help Book,Books,Simon & Schuster,9.77
+PRD-00290,Xiaomi 4K TV,Electronics,Xiaomi,200.07
+PRD-00291,LEGO Action Figure,Toys & Games,LEGO,13.11
+PRD-00292,Dell Laptop,Electronics,Dell,207.44
+PRD-00293,PepsiCo Chocolate Bar,Grocery,PepsiCo,11.7
+PRD-00294,LG Smartwatch,Electronics,LG,157.86
+PRD-00295,Hasbro Board Game,Toys & Games,Hasbro,22.79
+PRD-00296,Kellogg's Pasta,Grocery,Kellogg's,7.99
+PRD-00297,Coca-Cola Coffee Beans,Grocery,Coca-Cola,6.45
+PRD-00298,Mattel Remote Car,Toys & Games,Mattel,71.31
+PRD-00299,Hasbro Building Blocks Set,Toys & Games,Hasbro,26.63
+PRD-00300,Dove Moisturizer,Beauty & Personal Care,Dove,19.34
+PRD-00301,Mattel Plush Toy,Toys & Games,Mattel,17.33
+PRD-00302,Uniqlo Jeans,Clothing,Uniqlo,80.75
+PRD-00303,Oxford Sci-Fi Novel,Books,Oxford,13.55
+PRD-00304,HarperCollins Self-Help Book,Books,HarperCollins,20.53
+PRD-00305,Ravensburger Building Blocks Set,Toys & Games,Ravensburger,38.84
+PRD-00306,The North Face Dumbbell Set,Sports & Outdoors,The North Face,53.37
+PRD-00307,The North Face Running Shoes,Sports & Outdoors,The North Face,18.57
+PRD-00308,The Ordinary Serum,Beauty & Personal Care,The Ordinary,32.85
+PRD-00309,Philips Vacuum Cleaner,Home & Kitchen,Philips,48.56
+PRD-00310,Adidas Dress,Clothing,Adidas,58.97
+PRD-00311,Yonex Running Shoes,Sports & Outdoors,Yonex,31.21
+PRD-00312,Decathlon Badminton Racket,Sports & Outdoors,Decathlon,47.14
+PRD-00313,Nike T-Shirt,Clothing,Nike,49.24
+PRD-00314,Philips Cookware Set,Home & Kitchen,Philips,175.8
+PRD-00315,Dyson Vacuum Cleaner,Home & Kitchen,Dyson,113.28
+PRD-00316,Dyson Air Fryer,Home & Kitchen,Dyson,106.03
+PRD-00317,Yonex Hiking Backpack,Sports & Outdoors,Yonex,80.68
+PRD-00318,The Ordinary Serum,Beauty & Personal Care,The Ordinary,13.78
+PRD-00319,T-fal Vacuum Cleaner,Home & Kitchen,T-fal,132.71
+PRD-00320,Kellogg's Soft Drink Pack,Grocery,Kellogg's,9.62
+PRD-00321,Kellogg's Olive Oil,Grocery,Kellogg's,9.77
+PRD-00322,The North Face Yoga Mat,Sports & Outdoors,The North Face,52.21
+PRD-00323,T-fal Air Fryer,Home & Kitchen,T-fal,57.23
+PRD-00324,HarperCollins Sci-Fi Novel,Books,HarperCollins,11.09
+PRD-00325,Fisher-Price Building Blocks Set,Toys & Games,Unknown,30.02
+PRD-00326,L'Oreal Perfume,Beauty & Personal Care,L'Oreal,19.27
+PRD-00327,LEGO Building Blocks Set,Toys & Games,LEGO,25.48
+PRD-00328,Random House Children's Book,Books,Random House,17.3
+PRD-00329,L'Oreal Moisturizer,Beauty & Personal Care,L'Oreal,6.31
+PRD-00330,Dyson Toaster,Home & Kitchen,Dyson,61.3
+PRD-00331,Nivea Serum,Beauty & Personal Care,Nivea,50.86
+PRD-00332,Zara Jacket,Clothing,Zara,79.29
+PRD-00333,Dove Shampoo,Beauty & Personal Care,Dove,22.7
+PRD-00334,Hasbro Puzzle,Toys & Games,Hasbro,30.03
+PRD-00335,Levi's Dress,Clothing,Levi's,9.1
+PRD-00336,Oxford Biography,Books,Oxford,13.85
+PRD-00337,Dell 4K TV,Electronics,Dell,337.34
+PRD-00338,The Ordinary Moisturizer,Beauty & Personal Care,The Ordinary,17.63
+PRD-00339,Apple Laptop,Electronics,Apple,458.14
+PRD-00340,Nestle Olive Oil,Grocery,Nestle,17.84
+PRD-00341,Uniqlo T-Shirt,Clothing,Uniqlo,26.13
+PRD-00342,Kellogg's Olive Oil,Grocery,Kellogg's,11.65
+PRD-00343,Hasbro Plush Toy,Toys & Games,Hasbro,72.51
+PRD-00344,Simon & Schuster Self-Help Book,Books,Simon & Schuster,8.95
+PRD-00345,Fisher-Price Board Game,Toys & Games,Fisher-Price,24.1
+PRD-00346,Ravensburger Board Game,Toys & Games,Ravensburger,12.13
+PRD-00347,Nestle Cereal,Grocery,Nestle,7.17
+PRD-00348,IKEA Toaster,Home & Kitchen,IKEA,260.14
+PRD-00349,Oxford Novel,Books,Oxford,15.15
+PRD-00350,Xiaomi Smartwatch,Electronics,Xiaomi,32.55
+PRD-00351,Scholastic Biography,Books,Scholastic,11.04
+PRD-00352,Adidas Hoodie,Clothing,Adidas,14.01
+PRD-00353,Oxford Sci-Fi Novel,Books,Oxford,19.58
+PRD-00354,Random House Biography,Books,Random House,22.39
+PRD-00355,Decathlon Dumbbell Set,Sports & Outdoors,Decathlon,89.86
+PRD-00356,Scholastic Children's Book,Books,Scholastic,24.94
+PRD-00357,Mattel Building Blocks Set,Toys & Games,Mattel,13.12
+PRD-00358,Fisher-Price Plush Toy,Toys & Games,Fisher-Price,37.31
+PRD-00359,Yonex Dumbbell Set,Sports & Outdoors,Yonex,44.76
+PRD-00360,Penguin Cookbook,Books,Penguin,30.08
+PRD-00361,Kraft Pasta,Grocery,Kraft,16.04
+PRD-00362,Sony Laptop,Electronics,Sony,1058.32
+PRD-00363,LG Laptop,Electronics,LG,78.74
+PRD-00364,Samsung Laptop,Electronics,Samsung,69.93
+PRD-00365,Nivea Shampoo,Beauty & Personal Care,Nivea,16.58
+PRD-00366,Under Armour Dumbbell Set,Sports & Outdoors,Under Armour,45.99
+PRD-00367,Fisher-Price Plush Toy,Toys & Games,Fisher-Price,19.99
+PRD-00368,Nivea Perfume,Beauty & Personal Care,Nivea,13.1
+PRD-00369,KitchenAid Vacuum Cleaner,Home & Kitchen,KitchenAid,90.76
+PRD-00370,Kraft Cereal,Grocery,Kraft,8.63
+PRD-00371,Playmobil Plush Toy,Toys & Games,Playmobil,19.53
+PRD-00372,Breville Air Fryer,Unknown,Breville,28.09
+PRD-00373,Philips Air Fryer,Home & Kitchen,Philips,15.26
+PRD-00374,IKEA Air Fryer,Home & Kitchen,IKEA,186.32
+PRD-00375,Uniqlo Hoodie,Clothing,Uniqlo,79.39
+PRD-00376,Levi's Dress,Clothing,Levi's,58.53
+PRD-00377,Coca-Cola Coffee Beans,Grocery,Coca-Cola,14.32
+PRD-00378,Decathlon Dumbbell Set,Sports & Outdoors,Decathlon,32.99
+PRD-00379,Decathlon Running Shoes,Sports & Outdoors,Decathlon,73.43
+PRD-00380,Estee Lauder Shampoo,Beauty & Personal Care,Estee Lauder,11.32
+PRD-00381,HarperCollins Cookbook,Books,HarperCollins,18.98
+PRD-00382,Unilever Olive Oil,Grocery,Unilever,7.42
+PRD-00383,Mattel Building Blocks Set,Toys & Games,Mattel,42.2
+PRD-00384,The North Face Dumbbell Set,Sports & Outdoors,The North Face,146.4
+PRD-00385,Yonex Badminton Racket,Sports & Outdoors,Yonex,24.51
+PRD-00386,PepsiCo Olive Oil,Grocery,PepsiCo,8.45
+PRD-00387,Nivea Perfume,Beauty & Personal Care,Nivea,23.12
+PRD-00388,Coca-Cola Pasta,Grocery,Coca-Cola,4.46
+PRD-00389,Dell Wireless Headphones,Electronics,Dell,44.55
+PRD-00390,Hasbro Action Figure,Toys & Games,Hasbro,74.45
+PRD-00391,Nivea Perfume,Beauty & Personal Care,Nivea,26.61
+PRD-00392,Sony Smartwatch,Electronics,Sony,102.96
+PRD-00393,Simon & Schuster Cookbook,Books,Simon & Schuster,17.83
+PRD-00394,Dove Moisturizer,Beauty & Personal Care,Dove,16.62
+PRD-00395,Bose Bluetooth Speaker,Electronics,Bose,197.88
+PRD-00396,Wilson Dumbbell Set,Sports & Outdoors,Wilson,36.13
+PRD-00397,Playmobil Remote Car,Toys & Games,Playmobil,27.96
+PRD-00398,KitchenAid Toaster,Home & Kitchen,KitchenAid,117.15
+PRD-00399,The North Face Running Shoes,Sports & Outdoors,The North Face,74.85
+PRD-00400,Wilson Yoga Mat,Sports & Outdoors,Wilson,136.26
+PRD-00401,T-fal Vacuum Cleaner,Home & Kitchen,T-fal,95.69
+PRD-00402,Kraft Cereal,Grocery,Kraft,11.15
+PRD-00403,Fisher-Price Building Blocks Set,Toys & Games,Fisher-Price,79.21
+PRD-00404,Xiaomi Smartwatch,Electronics,Xiaomi,148.97
+PRD-00405,Coca-Cola Soft Drink Pack,Grocery,Coca-Cola,3.72
+PRD-00406,Kellogg's Olive Oil,Grocery,Kellogg's,16.41
+PRD-00407,IKEA Air Fryer,Home & Kitchen,IKEA,87.82
+PRD-00408,Ravensburger Board Game,Toys & Games,Ravensburger,29.55
+PRD-00409,Xiaomi Tablet,Electronics,Xiaomi,380.61
+PRD-00410,Nestle Chocolate Bar,Grocery,Nestle,8.85
+PRD-00411,Nivea Serum,Beauty & Personal Care,Nivea,6.19
+PRD-00412,Maybelline Lipstick,Beauty & Personal Care,Maybelline,36.87
+PRD-00413,Samsung Digital Camera,Electronics,Samsung,99.96
+PRD-00414,Kraft Chocolate Bar,Grocery,Kraft,6.8
+PRD-00415,Xiaomi Digital Camera,Electronics,Xiaomi,27.77
+PRD-00416,Zara Hoodie,Clothing,Zara,57.53
+PRD-00417,Adidas Dress,Clothing,Adidas,8.26
+PRD-00418,Playmobil Puzzle,Toys & Games,Playmobil,62.79
+PRD-00419,Uniqlo Jacket,Clothing,Uniqlo,29.71
+PRD-00420,Nestle Coffee Beans,Grocery,Nestle,16.48
+PRD-00421,Maybelline Sunscreen,Beauty & Personal Care,Maybelline,28.29
+PRD-00422,Dell Tablet,Electronics,Dell,946.34
+PRD-00423,Samsung Smartphone,Electronics,Samsung,254.28
+PRD-00424,Bose Wireless Headphones,Electronics,Bose,529.2
+PRD-00425,Scholastic Novel,Books,Scholastic,13.73
+PRD-00426,LEGO Action Figure,Toys & Games,LEGO,11.73
+PRD-00427,Nike T-Shirt,Clothing,Nike,65.4
+PRD-00428,Ravensburger Puzzle,Toys & Games,Ravensburger,11.55
+PRD-00429,LG Laptop,Electronics,LG,353.48
+PRD-00430,Mattel Action Figure,Toys & Games,Mattel,15.72
+PRD-00431,PepsiCo Pasta,Grocery,PepsiCo,12.62
+PRD-00432,Hasbro Remote Car,Toys & Games,Hasbro,91.44
+PRD-00433,Maybelline Moisturizer,Beauty & Personal Care,Maybelline,32.94
+PRD-00434,Ravensburger Plush Toy,Toys & Games,Ravensburger,26.36
+PRD-00435,Sony Wireless Headphones,Electronics,Sony,266.4
+PRD-00436,Zara T-Shirt,Clothing,Zara,26.68
+PRD-00437,Sony Digital Camera,Electronics,Sony,1449.33
+PRD-00438,Scholastic Novel,Books,Scholastic,12.6
+PRD-00439,Dove Shampoo,Beauty & Personal Care,Dove,20.79
+PRD-00440,Nivea Moisturizer,Beauty & Personal Care,Nivea,31.1
+PRD-00441,Playmobil Plush Toy,Toys & Games,Playmobil,27.68
+PRD-00442,Nike Hoodie,Clothing,Nike,48.41
+PRD-00443,The Ordinary Lipstick,Beauty & Personal Care,The Ordinary,16.37
+PRD-00444,Uniqlo Dress,Clothing,Uniqlo,31.43
+PRD-00445,Breville Vacuum Cleaner,Home & Kitchen,Breville,139.97
+PRD-00446,Maybelline Sunscreen,Beauty & Personal Care,Maybelline,37.23
+PRD-00447,Unilever Chocolate Bar,Grocery,Unilever,13.31
+PRD-00448,HarperCollins Self-Help Book,Books,HarperCollins,35.32
+PRD-00449,Dell 4K TV,Electronics,Dell,429.93
+PRD-00450,Scholastic Children's Book,Books,Scholastic,27.51
+PRD-00451,Bose 4K TV,Electronics,Bose,42.75
+PRD-00452,PepsiCo Coffee Beans,Grocery,PepsiCo,13.23
+PRD-00453,Maybelline Lipstick,Beauty & Personal Care,Maybelline,24.69
+PRD-00454,Uniqlo Sneakers,Clothing,Uniqlo,88.6
+PRD-00455,LG Bluetooth Speaker,Electronics,LG,13.73
+PRD-00456,Zara Dress,Clothing,Zara,33.16
+PRD-00457,Kellogg's Olive Oil,Grocery,Kellogg's,11.55
+PRD-00458,Decathlon Yoga Mat,Sports & Outdoors,Decathlon,23.09
+PRD-00459,Fisher-Price Remote Car,Toys & Games,Fisher-Price,17.3
+PRD-00460,Maybelline Sunscreen,Beauty & Personal Care,Maybelline,53.86
+PRD-00461,Penguin Novel,Books,Penguin,22.9
+PRD-00462,Uniqlo Jeans,Clothing,Uniqlo,111.88
+PRD-00463,Unilever Chocolate Bar,Grocery,Unilever,10.06
+PRD-00464,KitchenAid Cookware Set,Home & Kitchen,KitchenAid,27.47
+PRD-00465,Penguin Biography,Books,Penguin,15.46
+PRD-00466,Nivea Moisturizer,Beauty & Personal Care,Nivea,16.53
+PRD-00467,L'Oreal Shampoo,Beauty & Personal Care,L'Oreal,33.68
+PRD-00468,Coca-Cola Pasta,Grocery,Coca-Cola,15.27
+PRD-00469,H&M Sweater,Clothing,H&M,49.8
+PRD-00470,Scholastic Children's Book,Books,Scholastic,55.42
+PRD-00471,Under Armour Badminton Racket,Sports & Outdoors,Under Armour,119.42
+PRD-00472,Decathlon Hiking Backpack,Sports & Outdoors,Decathlon,27.21
+PRD-00473,LG Laptop,Electronics,LG,444.05
+PRD-00474,H&M Sneakers,Clothing,H&M,37.22
+PRD-00475,Dyson Toaster,Home & Kitchen,Dyson,63.65
+PRD-00476,IKEA Blender,Home & Kitchen,IKEA,196.53
+PRD-00477,The North Face Running Shoes,Sports & Outdoors,The North Face,26.1
+PRD-00478,Penguin Cookbook,Books,Penguin,28.81
+PRD-00479,The Ordinary Serum,Beauty & Personal Care,The Ordinary,34.72
+PRD-00480,Yonex Badminton Racket,Sports & Outdoors,Yonex,47.14
+PRD-00481,Yonex Yoga Mat,Sports & Outdoors,Yonex,15.72
+PRD-00482,H&M Dress,Clothing,H&M,34.81
+PRD-00483,Simon & Schuster Cookbook,Books,Simon & Schuster,4.15
+PRD-00484,Philips Vacuum Cleaner,Home & Kitchen,Philips,161.51
+PRD-00485,Xiaomi Wireless Headphones,Electronics,Xiaomi,250.77
+PRD-00486,Yonex Running Shoes,Sports & Outdoors,Yonex,135.25
+PRD-00487,Yonex Running Shoes,Sports & Outdoors,Yonex,60.52
+PRD-00488,H&M Sneakers,Clothing,H&M,90.91
+PRD-00489,Oxford Self-Help Book,Books,Oxford,13.51
+PRD-00490,Random House Novel,Books,Random House,23.45
+PRD-00491,The Ordinary Lipstick,Beauty & Personal Care,The Ordinary,19.39
+PRD-00492,Estee Lauder Perfume,Beauty & Personal Care,Estee Lauder,20.73
+PRD-00493,Maybelline Sunscreen,Beauty & Personal Care,Maybelline,23.44
+PRD-00494,Dyson Vacuum Cleaner,Home & Kitchen,Dyson,94.64
+PRD-00495,Playmobil Remote Car,Toys & Games,Playmobil,19.4
+PRD-00496,Random House Cookbook,Books,Random House,22.87
+PRD-00497,Under Armour Tent,Sports & Outdoors,Under Armour,50.81
+PRD-00498,L'Oreal Serum,Beauty & Personal Care,L'Oreal,9.81
+PRD-00499,KitchenAid Blender,Home & Kitchen,KitchenAid,21.38
+PRD-00500,Oxford Novel,Books,Oxford,31.9
